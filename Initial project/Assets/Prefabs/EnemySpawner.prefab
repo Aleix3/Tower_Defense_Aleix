@@ -44,6 +44,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a9d790176ad9d0640808c56079668a73, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  enemy: {fileID: 19588385245968726, guid: 8ee08d04ad5df46fbb2e97260b63420b, type: 3}
-  spawnRate: 2
+  enemy: {fileID: 19588385245968726, guid: 75ac2497a54fc69438e623987526def5, type: 3}
+  fastEnemy: {fileID: 19588385245968726, guid: 8ee08d04ad5df46fbb2e97260b63420b, type: 3}
+  tankEnemy: {fileID: 19588385245968726, guid: 25ff08af77a330d46860f75bfd495a6d, type: 3}
+  levelsJson: {fileID: 4900000, guid: 712b9c53ce4bfc44fbf8c490ca36038c, type: 3}
   target: {fileID: 0}
