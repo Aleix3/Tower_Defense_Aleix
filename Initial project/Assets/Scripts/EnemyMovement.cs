@@ -25,14 +25,18 @@ public class EnemyMovement : MonoBehaviour
 
     }
 
-    private void OnCollisionEnter(Collision collision)
+    private void OnTriggerEnter(Collider other)
     {
         if (target == null)
             return;
-        if(collision.gameObject.CompareTag("MainTower"))
+        if (other.gameObject.CompareTag("MainTower"))
         {
-            collision.gameObject.GetComponent<MainTower>().GetDamage(damage);
+            other.gameObject.GetComponent<MainTower>().GetDamage(damage);
             Destroy(gameObject);
         }
     }
+
+    
+
+    
 }
