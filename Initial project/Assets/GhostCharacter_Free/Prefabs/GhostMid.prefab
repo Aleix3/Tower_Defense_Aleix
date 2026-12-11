@@ -176,6 +176,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Target
   health: 40
   renderer: {fileID: 839705036205447455}
+  value: 100
 --- !u!135 &2096315423639802137
 SphereCollider:
   m_ObjectHideFlags: 0
