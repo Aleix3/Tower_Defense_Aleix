@@ -1,3 +1,4 @@
+using TMPro;
 using UnityEngine;
 
 public class EnemySpawner : MonoBehaviour
@@ -11,6 +12,8 @@ public class EnemySpawner : MonoBehaviour
     private float timeCounter = 0;
     private int currentLevel = 0;
     private LevelData[] levels;
+
+    public TextMeshProUGUI waveText;
 
     [System.Serializable]
     public class LevelData
@@ -41,6 +44,7 @@ public class EnemySpawner : MonoBehaviour
         if (total == 0)
         {
             currentLevel++;
+            waveText.text = "wave " + levels[currentLevel].level.ToString();
             return;
         }
 
